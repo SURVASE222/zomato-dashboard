@@ -77,7 +77,7 @@ The dataset contains information about restaurants, including:
 Example:
 
 ```
-Dashboard Preview-(https://github.com/SURVASE222/zomato-dashboard/blob/main/zomatoDashboard.png)
+Dashboard Preview-(zomatoDashboard.png)
 
 ```
 
